@@ -1,2 +1,8 @@
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /submit/
+Disallow: /received/
+Disallow: /staff/
+Disallow: /customer-portal/
+Disallow: /preview/
+Sitemap: https://bolt-action.net/sitemap.xml
